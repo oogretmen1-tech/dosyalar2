@@ -1,0 +1,1 @@
+- yerli-mali/findik-tek.png — tek bütün fındık (şeffaf PNG), sayma ve tahmin etkinlikleri için; Dijo fındık görselinden ayrıldı (17 Aralık 2026). İlk kullanım: 2. sınıf 14–18 Aralık değerlendirme, 10. soru
