@@ -6,3 +6,7 @@ Hasan'ın ürettiği görseller. Beyaz Baston Görme Engelliler Haftası panolar
 - rehber-kopek.jpg — golden retriever rehber köpek, beyaz koşum, yandan
 - sari-kilavuz-yol.jpg — yukarıdan sarı kılavuz yol şeridi (çizgili ve noktalı taşlar), iki yanda gri kaldırım
 - boyama-braille-kitap-baston.jpg, boyama-rehber-kopek.jpg, boyama-engelsiz-davranislar.jpg — aynı konuların boyama (siyah kontur) hâlleri
+
+## Düzeltme (2 Ocak 2027)
+- braille-kitap-baston-kollu.jpg — GÜNCEL hâli. Kola kazak kolu eklendi. Eski braille-kitap-baston.jpg dosyasında el bilekte bitiyor, kopuk gibi duruyor; yeni işlerde kullanılmaz.
+- Videolardaki (dosyalar3/video/beyaz-baston-haftasi-reels*) pano eski hâlidir; yeni gönderi ve videolarda pano/pano-baston-bitmis-pano.pdf kullanılır.
